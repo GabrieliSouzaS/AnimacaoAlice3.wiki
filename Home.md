@@ -27,7 +27,8 @@ Sequência da animação:
 7. O menino espectador dá risada ao ver que a bola foi para longe.
 
 3. Arquivo do Projeto Alice 3:
-//link será colocado aqui
+https://github.com/GabrieliSouzaS/AnimacaoAlice3/blob/main/StoryboardBola.a3p 
+
 4. Vídeo - Conceitos de Orientação a Objetos: 
 //link do video vai ser inserido aqui 
 Neste vídeo são apresentados os conceitos de Orientação a Objetos utilizados na construção da animação:

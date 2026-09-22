@@ -31,6 +31,7 @@ https://github.com/GabrieliSouzaS/AnimacaoAlice3/blob/main/StoryboardBola.a3p
 
 4. Vídeo - Conceitos de Orientação a Objetos: 
 
+https://github.com/user-attachments/assets/f803e6ba-da7a-431f-85e2-0219095340e2 
 
 Neste vídeo são apresentados os conceitos de Orientação a Objetos utilizados na construção da animação:
 - **Classes e Objetos**
